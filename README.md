@@ -1,7 +1,9 @@
 # Quicklink Agent
 
-An AI-powered agent framework for automating appointment scheduling and web interactions using the Strands agents library.
+An AI-powered agent framework for automating appointment scheduling and web interactions using the Strands agents library. I built this project as a proof of concept. Showcase capabilities of AI agent and AWS Strands agentic framework usage. 
 
+
+Note: Readme File Created using Github Copilot.
 ## Overview
 
 Quicklink Agent is a Python project that demonstrates the capabilities of building intelligent agents using the Strands framework. The project includes multiple implementations showing different approaches to agent-based automation:
